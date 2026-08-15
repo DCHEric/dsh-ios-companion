@@ -1,0 +1,7 @@
+# Installs the dedicated mobile bridge without changing the Harness Web server bind address.
+- insert:
+    - id: ios-companion-bridge
+      name: dsh-ios-companion
+      config:
+        host: 127.0.0.1
+        port: 3090
